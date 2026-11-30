@@ -27,3 +27,22 @@
 .pd-mini-meta{font-size:.82rem;opacity:.75;margin:2px 0}.pd-mini-price{font-weight:800;margin:2px 0 6px}
 .pcard-link{color:inherit;text-decoration:none}.pcard-img .pcard-link{display:block}
 @media (max-width:760px){.pd-top,.pd-grid{grid-template-columns:1fr}}
+
+/* Barra de compra fija en celular: no rediseña la ficha, solo deja Agregar y WhatsApp a la vista al bajar. */
+.pd-buybar{display:none}
+@media (max-width:760px){
+  .pd-buybar{display:flex;align-items:center;justify-content:space-between;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:80;padding:10px 12px calc(10px + env(safe-area-inset-bottom,0px));background:rgba(5,11,24,.94);border-top:1px solid rgba(46,230,255,.22);box-shadow:0 -8px 28px rgba(0,0,0,.35);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+  .pd-buybar-info{display:flex;flex-direction:column;min-width:0;line-height:1.25}
+  .pd-buybar-info strong{font:700 .82rem/1.2 Montserrat,sans-serif;color:#E7EEF9;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .pd-buybar-info span{font:800 .95rem/1.2 Montserrat,sans-serif;color:#fff}
+  .pd-buybar-actions{display:flex;gap:8px;flex:none}
+  .pd-buybar-actions .btn{margin:0;padding:10px 12px;min-height:44px}
+  body:has(.pd-buybar){padding-bottom:86px}
+  body:has(.pd-buybar) .wa-float{bottom:86px}
+  body:has(.pd-buybar) .mascota-root{bottom:84px}
+  body:has(.pd-buybar) .cart-fab{bottom:154px}
+  body:has(.pd-buybar) .mascota-panel{bottom:168px;max-height:calc(100dvh - 184px)}
+}
+@media (max-width:760px) and (max-width:600px){
+  body:has(.pd-buybar) .cart-fab{bottom:148px}
+}
