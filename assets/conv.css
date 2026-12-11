@@ -36,3 +36,29 @@ body.wow .btn-falabella,body.wow .btn-falabella span{color:#111!important}
 .falabella-gallery img{width:100%;height:auto;display:block;aspect-ratio:16/10;object-fit:cover;object-position:top center;transition:transform .25s}
 .falabella-gallery a:hover img{transform:scale(1.03)}
 .falabella-gallery a:focus-visible{outline:2px solid #AAD500;outline-offset:3px}
+
+/* Vitrina de Falabella (11 dic 2026) */
+.fb-vitrina{position:relative;display:grid;gap:26px;align-items:center;margin:8px 0 30px;padding:28px 22px;border-radius:20px;overflow:hidden;background:radial-gradient(120% 140% at 100% 0%,rgba(170,213,0,.10),transparent 55%),linear-gradient(160deg,rgba(255,255,255,.06),rgba(255,255,255,.015));border:1px solid rgba(170,213,0,.28);box-shadow:0 18px 50px rgba(0,0,0,.28)}
+.fb-vitrina::before{content:"";position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,#AAD500,rgba(170,213,0,.15))}
+.fb-vitrina-info{display:flex;flex-direction:column;gap:12px;align-items:flex-start}
+.fb-vitrina .fb-mark{display:inline-flex;align-items:baseline;gap:0;font-family:var(--ff-h);font-weight:800;font-size:1.55rem;letter-spacing:-.01em;color:#AAD500;line-height:1}
+.fb-vitrina .fb-mark small{font-size:.72rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:inherit;opacity:.75;margin-left:12px;border-left:1px solid rgba(170,213,0,.45)}
+.fb-vitrina .kicker{margin:4px 0 0;color:#AAD500}
+body.wow .fb-vitrina .kicker{color:#AAD500}
+.fb-vitrina h2,.fb-vitrina h3{margin:0;font-size:clamp(1.35rem,2.2vw,1.8rem);line-height:1.2}
+.fb-vitrina p{margin:0}
+.fb-vitrina .fb-lead{opacity:.9;max-width:34em}
+.fb-vitrina ul{margin:2px 0 0;padding:0;list-style:none;display:flex;flex-direction:column;gap:6px;font-size:.95rem}
+.fb-vitrina li{position:relative;padding-left:1.5em}
+.fb-vitrina li::before{content:"";position:absolute;left:0;top:.45em;width:.7em;height:.4em;border-left:2px solid #AAD500;border-bottom:2px solid #AAD500;transform:rotate(-45deg)}
+.fb-vitrina .btn-falabella{margin-top:6px;text-decoration:none}
+.fb-vitrina .fb-url{font-size:.82rem;opacity:.65;word-break:break-all}
+.fb-screen{display:block;width:100%;border-radius:14px;overflow:hidden;background:#fff;border:1px solid rgba(255,255,255,.14);box-shadow:0 22px 48px rgba(0,0,0,.45);text-decoration:none;transition:transform .35s ease,box-shadow .35s ease}
+.fb-screen:hover{transform:translateY(-3px);box-shadow:0 28px 56px rgba(0,0,0,.5)}
+.fb-screen:focus-visible{outline:2px solid #AAD500;outline-offset:4px}
+.fb-screen-bar{display:flex;align-items:center;gap:6px;padding:9px 12px;background:#EEF1F4;border-bottom:1px solid #DDE2E7}
+.fb-screen-bar i{width:9px;height:9px;border-radius:50%;background:#C9D0D7;display:block}
+.fb-screen-bar span{flex:1;margin-left:8px;padding:4px 12px;border-radius:99px;background:#fff;border:1px solid #DDE2E7;font-size:.74rem;color:#4A5560;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.fb-screen img{display:block;width:100%;height:auto}
+@media (min-width:900px){.fb-vitrina{grid-template-columns:minmax(280px,.85fr) 1.15fr;padding:40px 40px 40px 44px;gap:40px}}
+@media (prefers-reduced-motion:reduce){.fb-screen{transition:none}.fb-screen:hover{transform:none}}
