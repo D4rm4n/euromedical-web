@@ -62,3 +62,31 @@ body.wow .fb-vitrina .kicker{color:#AAD500}
 .fb-screen img{display:block;width:100%;height:auto}
 @media (min-width:900px){.fb-vitrina{grid-template-columns:minmax(280px,.85fr) 1.15fr;padding:40px 40px 40px 44px;gap:40px}}
 @media (prefers-reduced-motion:reduce){.fb-screen{transition:none}.fb-screen:hover{transform:none}}
+
+/* Creatina: venta por kilos, bultos y doypack (14 dic 2026) */
+.cr-venta{position:relative;margin:22px 0 26px;text-align:left;padding:24px 20px 22px;border-radius:18px;overflow:hidden;background:radial-gradient(120% 140% at 100% 0%,rgba(46,230,255,.10),transparent 55%),linear-gradient(160deg,rgba(255,255,255,.06),rgba(255,255,255,.015));border:1px solid rgba(46,230,255,.22)}
+.cr-venta::before{content:"";position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,#F5DC00,rgba(245,220,0,.1))}
+.cr-venta .kicker{margin:0 0 6px}
+.cr-venta h2,.cr-venta h3{margin:0 0 14px;line-height:1.2}
+.cr-venta h2{font-size:clamp(1.3rem,2.4vw,1.75rem)}
+.cr-venta h3{font-size:1.2rem}
+.cr-venta-grid{display:grid;gap:10px;grid-template-columns:1fr;margin:0 0 16px;padding:0;list-style:none}
+.cr-venta-grid li{display:flex;gap:12px;align-items:flex-start;padding:12px 14px;border-radius:12px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08)}
+.cr-venta-grid .cr-ic{flex:0 0 34px;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:rgba(245,220,0,.14);color:#F5DC00;font-weight:800;font-size:.95rem}
+.cr-venta-grid strong{display:block;font-family:var(--ff-h);margin-bottom:2px}
+.cr-venta-grid span{opacity:.88;font-size:.95rem}
+.cr-venta-actions{display:flex;flex-wrap:wrap;gap:8px}
+.cr-venta-actions .btn{justify-content:center;text-decoration:none}
+.cr-venta-compact{margin:0 0 16px;padding:18px 16px 16px}
+.cr-venta-note{margin:0 0 12px;font-size:.95rem}
+@media (min-width:820px){.cr-venta{padding:30px 32px 28px}.cr-venta-grid{grid-template-columns:repeat(3,1fr)}.cr-venta-compact .cr-venta-grid{grid-template-columns:1fr}}
+@media (max-width:520px){.cr-venta-actions .btn{flex:1 1 100%}}
+
+/* Maquila: alcance (14 dic 2026) */
+.maq-scope{position:relative;margin:2rem 0;padding:26px 22px;border-radius:18px;overflow:hidden;background:radial-gradient(120% 140% at 0% 0%,rgba(245,220,0,.08),transparent 55%),linear-gradient(160deg,rgba(255,255,255,.06),rgba(255,255,255,.015));border:1px solid rgba(245,220,0,.28);border-left:5px solid #F5DC00}
+.maq-scope .kicker{margin:0 0 6px}
+.maq-scope h2{margin:0 0 10px;font-size:clamp(1.25rem,2.3vw,1.65rem);line-height:1.25}
+.maq-scope p{margin:0}
+.maq-scope-tags{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 0;padding:0;list-style:none}
+.maq-scope-tags li{padding:6px 14px;border-radius:99px;border:1px solid rgba(46,230,255,.3);background:rgba(46,230,255,.07);font-weight:600;font-size:.92rem}
+@media (min-width:820px){.maq-scope{padding:32px 36px}}
