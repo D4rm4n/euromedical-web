@@ -90,3 +90,51 @@ body.wow .fb-vitrina .kicker{color:#AAD500}
 .maq-scope-tags{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 0;padding:0;list-style:none}
 .maq-scope-tags li{padding:6px 14px;border-radius:99px;border:1px solid rgba(46,230,255,.3);background:rgba(46,230,255,.07);font-weight:600;font-size:.92rem}
 @media (min-width:820px){.maq-scope{padding:32px 36px}}
+/* Selector rápido en hub de creatina y enlaces visibles a productos en blog (28 dic 2026) */
+.cr-quick-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:14px 0 18px}
+.cr-quick-card{display:flex;flex-direction:column;gap:4px;padding:12px 12px;border-radius:14px;border:1px solid rgba(46,230,255,.22);background:rgba(255,255,255,.04);text-decoration:none!important;color:#E7EEF9!important;transition:border-color .18s,background .18s,transform .15s;min-height:48px}
+.cr-quick-card:hover{border-color:#2EE6FF;background:rgba(46,230,255,.10);transform:translateY(-2px)}
+.cr-quick-card .cr-qleft,.cr-quick-card .cr-qright{display:flex;flex-direction:column;gap:3px}
+.cr-qp-m{display:none}
+.cr-quick-card strong{font:800 1.02rem/1.15 Montserrat,sans-serif;color:#fff}
+.cr-quick-card .cr-qp{font:800 1.15rem/1.15 Montserrat,sans-serif;color:#2EE6FF}
+.cr-quick-card small{font-size:.78rem;opacity:.82;line-height:1.25}
+.cr-quick-card .cr-qcta{margin-top:4px;font:700 .78rem/1.2 Montserrat,sans-serif;color:#F5DC00}
+.cr-quick-card.is-best{border-color:rgba(245,220,0,.55);background:linear-gradient(160deg,rgba(245,220,0,.10),rgba(46,230,255,.06))}
+.cr-table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:1rem 0 1.5rem;border-radius:12px;border:1px solid rgba(255,255,255,.14)}
+.cr-table{width:100%;border-collapse:collapse;font-size:.94rem;background:rgba(255,255,255,.03)}
+.cr-table th,.cr-table td{padding:11px 10px;border-bottom:1px solid rgba(255,255,255,.1);text-align:left;white-space:nowrap}
+.cr-table th{font:700 .8rem/1.2 Montserrat,sans-serif;text-transform:uppercase;letter-spacing:.04em;background:rgba(255,255,255,.05);opacity:.9}
+.cr-table tr:last-child td{border-bottom:0}
+@media (max-width:640px){
+  .cr-quick-grid{grid-template-columns:1fr;gap:8px}
+  .cr-quick-card{flex-direction:row;align-items:center;justify-content:flex-start;gap:14px;padding:12px 14px}
+  .cr-quick-card .cr-qleft{display:flex;flex-direction:column;gap:2px;align-items:flex-start}
+  .cr-qp-m{display:block;font:800 1.05rem/1.2 Montserrat,sans-serif;color:#2EE6FF;margin-top:2px}
+  .cr-quick-card .cr-qright{display:none}
+  
+  .cr-table{font-size:.86rem}
+  .cr-table th,.cr-table td{padding:9px 8px}
+}
+
+/* Tarjeta sutil y visible de producto relacionado dentro de artículos del blog */
+.blog-prod-card{display:flex;align-items:center;gap:14px;margin:1.5em 0;padding:14px 16px;border-radius:14px;background:linear-gradient(160deg,rgba(46,230,255,.09),rgba(255,255,255,.03));border:1px solid rgba(46,230,255,.26);border-left:4px solid #2EE6FF}
+.blog-prod-card .bpc-img{flex:0 0 64px;width:64px;height:64px;border-radius:10px;background:#fff;padding:4px;display:block;overflow:hidden}
+.blog-prod-card .bpc-img img{width:100%;height:100%;object-fit:contain;display:block}
+.blog-prod-card .bpc-body{min-width:0;flex:1}
+.blog-prod-card .bpc-k{margin:0 0 3px;font:700 .72rem/1.2 Montserrat,sans-serif;text-transform:uppercase;letter-spacing:.07em;color:#2EE6FF;opacity:.92}
+.blog-prod-card .bpc-t{margin:0 0 4px;font:700 .98rem/1.3 Montserrat,sans-serif;color:#fff}
+.blog-prod-card .bpc-t a{color:#fff!important;text-decoration:none}
+.blog-prod-card .bpc-t a:hover{text-decoration:underline}
+.blog-prod-card .bpc-d{margin:0;font-size:.88rem;line-height:1.4;opacity:.88}
+.blog-prod-card .bpc-act{flex:none}
+.blog-prod-card .btn{min-height:42px;padding:9px 15px;font-size:.84rem;white-space:nowrap}
+@media (max-width:600px){
+  .blog-prod-card{flex-wrap:wrap;gap:10px 12px;padding:13px 14px}
+  .blog-prod-card .bpc-img{flex:0 0 56px;width:56px;height:56px}
+  .blog-prod-card .bpc-act{flex:1 1 100%}
+  .blog-prod-card .bpc-act .btn{width:100%}
+}
+.blog-prod-card + .blog-prod-card{margin-top:-.6em}
+.bpc-links{flex:1 1 100%;margin:2px 0 0!important;font-size:.86rem;display:flex;flex-wrap:wrap;gap:6px 18px}
+.bpc-links .bpc-wa{font-weight:600}
